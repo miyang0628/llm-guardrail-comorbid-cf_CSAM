@@ -4,6 +4,7 @@
 
 [![Python](https://img.shields.io/badge/Python-3.10%2B-blue)](https://www.python.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![DOI](https://img.shields.io/badge/DOI-10.29220%2FCSAM.2026.33.6.849-blue)](https://doi.org/10.29220/CSAM.2026.33.6.849)
 
 ---
 
@@ -13,7 +14,8 @@ This repository contains the full analysis code for the paper:
 
 > **"A Guardrail-Augmented Counterfactual Explanation Framework for Comorbid
 > Hypertension and Diabetes Risk: An Age × Sex Stratified Approach"**
-> *Submitted to Communications for Statistical Applications and Methods (CSAM)*
+> *Communications for Statistical Applications and Methods (CSAM)*, 2026,
+> Vol. 33, No. 6, 849–875. <https://doi.org/10.29220/CSAM.2026.33.6.849>
 
 The paper proposes a three-stage hybrid framework that generates
 **guideline-constrained, personalized recourse pathways** for policyholders with
@@ -219,14 +221,20 @@ guardrail permitted ranges across strata for energy, sodium, and weight
 
 ## Citation
 
+If you use this code, please cite the published paper:
+
 ```bibtex
 @article{yang2026guardrail,
   title   = {A Guardrail-Augmented Counterfactual Explanation Framework for
-             Comorbid Hypertension and Diabetes Risk},
+             Comorbid Hypertension and Diabetes Risk: An Age {\texttimes} Sex
+             Stratified Approach},
   author  = {Yang, Munil and Chun, Heuiju},
   journal = {Communications for Statistical Applications and Methods},
   year    = {2026},
-  note    = {Under review}
+  volume  = {33},
+  number  = {6},
+  pages   = {849--875},
+  doi     = {10.29220/CSAM.2026.33.6.849}
 }
 ```
 
